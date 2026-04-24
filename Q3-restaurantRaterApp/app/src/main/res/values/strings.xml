@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">RestaurantRaterApp</string>
-    <string name="restaurant_name">The Copper Spoon</string>
-    <string name="restaurant_address">18 Market Street, Johannesburg</string>
+    <string name="restaurant_name">Richards\' Palace</string>
+    <string name="restaurant_address">18 Market Street, Polokwane</string>
     <string name="restaurant_heading">Restaurant Details</string>
     <string name="restaurant_name_label">Name</string>
     <string name="restaurant_address_label">Address</string>
