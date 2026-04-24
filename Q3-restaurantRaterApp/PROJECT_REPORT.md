@@ -56,11 +56,11 @@ The user taps "Rate Dish" in the bottom navigation. The app switches to DishRati
 - A text field to enter the dish name
 - A dropdown spinner with dish types (Entree, Main Course, Dessert, Beverage, Side)
 - A rating bar to select 1-5 stars
-- A "Show Rating" button
+- A "Post Rating" button
 - A result display area
 
 ### Step 4: Submitting a Rating
-When the user fills in the form and clicks "Show Rating":
+When the user fills in the form and clicks "Post Rating":
 1. The app validates that the dish name is not empty
 2. The app reads the selected dish type and rating
 3. A formatted summary appears on screen

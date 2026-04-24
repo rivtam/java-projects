@@ -347,7 +347,7 @@ To run the project, the following are required:
 2. Enter the dish name
 3. Select the dish type from the spinner
 4. Choose a rating using the rating bar
-5. Tap **Show Rating**
+5. Tap **Post Rating**
 6. View the result in the text area and in the toast message
 
 ### 9.3 Viewing Shared Result

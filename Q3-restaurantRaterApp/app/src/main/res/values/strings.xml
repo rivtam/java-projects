@@ -11,7 +11,7 @@
     <string name="dish_name_hint">Enter dish name</string>
     <string name="dish_type_label">Dish Type</string>
     <string name="rating_label">Rating</string>
-    <string name="submit_rating">Show Rating</string>
+    <string name="submit_rating">Post Rating</string>
     <string name="dish_name_required">Please enter a dish name.</string>
     <string name="rating_summary">%1$s (%2$s) rated %3$.1f/5</string>
     <string name="nav_restaurant">Restaurant</string>

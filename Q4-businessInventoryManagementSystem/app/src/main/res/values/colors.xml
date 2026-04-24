@@ -2,16 +2,17 @@
 <resources>
     <color name="black">#111111</color>
     <color name="white">#FFFFFF</color>
-    <color name="brand_primary">#0A4D68</color>
-    <color name="brand_primary_dark">#083344</color>
-    <color name="brand_secondary">#F4A259</color>
-    <color name="brand_background">#F5F7FA</color>
-    <color name="brand_on_primary">#FDFDFD</color>
-    <color name="brand_error">#B3261E</color>
-    <color name="card_primary">#FFFFFFFF</color>
-    <color name="card_border">#D9E2EC</color>
-    <color name="text_primary">#102A43</color>
-    <color name="text_secondary">#486581</color>
-    <color name="bottom_nav_checked">#0A4D68</color>
-    <color name="bottom_nav_unchecked">#486581</color>
+    <color name="brand_primary">#1976D2</color>
+    <color name="brand_primary_dark">#1565C0</color>
+    <color name="brand_secondary">#FF9800</color>
+    <color name="brand_background">#F5F5F5</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_error">#F44336</color>
+    <color name="card_primary">#FFFFFF</color>
+    <color name="card_border">#E0E0E0</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="bottom_nav_checked">#1976D2</color>
+    <color name="bottom_nav_unchecked">#757575</color>
+    <color name="green_accent">#4CAF50</color>
 </resources>

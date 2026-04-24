@@ -10,4 +10,10 @@
     </style>
 
     <style name="Theme.BusinessInventoryManagementSystem" parent="Base.Theme.BusinessInventoryManagementSystem" />
+
+    <style name="Theme.BusinessInventoryManagementSystem.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.BusinessInventoryManagementSystem</item>
+    </style>
 </resources>
