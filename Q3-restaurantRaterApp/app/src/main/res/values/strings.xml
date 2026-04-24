@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">RestaurantRaterApp</string>
+    <string name="restaurant_name">The Copper Spoon</string>
+    <string name="restaurant_address">18 Market Street, Johannesburg</string>
+    <string name="restaurant_heading">Restaurant Details</string>
+    <string name="restaurant_name_label">Name</string>
+    <string name="restaurant_address_label">Address</string>
+    <string name="latest_rating_label">Latest Rating</string>
+    <string name="no_rating_yet">No dishes rated yet.</string>
+    <string name="rate_dish_heading">Rate A Dish</string>
+    <string name="dish_name_hint">Enter dish name</string>
+    <string name="dish_type_label">Dish Type</string>
+    <string name="rating_label">Rating</string>
+    <string name="submit_rating">Show Rating</string>
+    <string name="dish_name_required">Please enter a dish name.</string>
+    <string name="rating_summary">%1$s (%2$s) rated %3$.1f/5</string>
+    <string name="nav_restaurant">Restaurant</string>
+    <string name="nav_rate_dish">Rate Dish</string>
+    <string-array name="dish_types">
+        <item>Entree</item>
+        <item>Main Course</item>
+        <item>Dessert</item>
+        <item>Beverage</item>
+        <item>Side</item>
+    </string-array>
+</resources>

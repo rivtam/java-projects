@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_restaurant"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/nav_restaurant" />
+
+    <item
+        android:id="@+id/navigation_rate_dish"
+        android:icon="@android:drawable/btn_star_big_on"
+        android:title="@string/nav_rate_dish" />
+</menu>
